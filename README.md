@@ -2,6 +2,12 @@
 
 Check a batch of LinkedIn single-image ad drafts before you upload them. Export the drafts as one CSV and run the batch check. For a single ad, open the checker in a browser. Both use the same rules and run on your computer.
 
+## Make a single-image ad
+
+Use the [LinkedIn ad templates](https://timkeeeeeen.github.io/maestro-ad-copy-check/) to try the same message in landscape, square and portrait. The editor works locally in your browser. Download a PNG to check the crop in the feed or take an SVG into Figma. The headline on the image is separate from the headline field in your CSV.
+
+To run the editor offline, open `docs/index.html` from the downloaded project. Keep the stylesheet and script in the same folder.
+
 ## Check a CSV
 
 Use Node.js 22 or newer. No packages, account or API key required.

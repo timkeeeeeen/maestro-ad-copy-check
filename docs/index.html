@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Lay out a LinkedIn single-image ad in three sizes. Edit the headline, brand and colors, then export a PNG for review or SVG for a design file.">
+<title>LinkedIn ad templates | Maestro Ad Copy Check</title>
+<link rel="stylesheet" href="style.css">
+<script src="studio.js" defer></script>
+</head>
+<body>
+<header><a href="https://maestrogtm.com/" class="brand"><svg aria-hidden="true" viewBox="0 0 32 32" width="29" height="29"><path fill="#194c3b" d="M0 26V6h5l11 13L27 6h5v20h-6V16L16 28 6 16v10Z"/></svg>Maestro</a><a href="https://github.com/timkeeeeeen/maestro-ad-copy-check">Source on GitHub ↗</a></header>
+<main>
+<h1>LinkedIn ad templates</h1>
+<p class="intro">Write one message. Check how it fits three single-image ad sizes.</p>
+<div class="layout">
+<form id="edit" autocomplete="off">
+<div class="row"><h2>Ad creative</h2><button type="reset" class="quiet">Reset</button></div>
+<label for="brand">Brand</label>
+<input id="brand" maxlength="26" value="Maestro">
+<label for="headline">Headline on the image</label>
+<textarea id="headline" rows="3" maxlength="85">Which ads booked sales meetings?</textarea>
+<label for="action">Call to action</label>
+<input id="action" maxlength="31" value="See the campaign report">
+<fieldset><legend>Color</legend>
+<div class="colors">
+<label><input type="radio" name="palette" value="lime" checked><span>Lime</span></label>
+<label><input type="radio" name="palette" value="blue"><span>Blue</span></label>
+<label><input type="radio" name="palette" value="coral"><span>Coral</span></label>
+</div></fieldset>
+<small>Your draft stays in this tab. Download a copy before you leave.</small>
+</form>
+<section aria-label="Artwork preview">
+<div class="formats" role="group" aria-label="Ad size"><button aria-pressed="true" data-size="landscape">Landscape</button><button aria-pressed="false" data-size="square">Square</button><button aria-pressed="false" data-size="portrait">Portrait</button></div>
+<div class="canvas" id="canvas"></div>
+<div class="row" id="info"><span id="size"></span><span id="device"></span></div>
+<div id="notice" role="status"></div>
+<div class="downloads"><button id="png">Download PNG ↓</button><button id="svg">Download SVG ↓</button></div>
+</section>
+</div>
+<div class="notes">
+<div><h2>Check the feed preview</h2><p>Download a PNG, then add it to the <a href="https://maestrogtm.com/linkedin-ad-mockup/">LinkedIn ad mockup</a> with your intro and headline. Check the final crop in Campaign Manager.</p></div>
+<div><h2>Use it in Figma</h2><p>Drag the SVG into a design file and ungroup the artwork. Some editors turn text into outlines. If you need different words, change them above and export again.</p></div>
+</div>
+</main>
+<footer><a href="https://github.com/timkeeeeeen/maestro-ad-copy-check/discussions">Ad Copy Check examples ↗</a><a href="https://www.linkedin.com/help/lms/answer/a426534/">LinkedIn specifications ↗</a></footer>
+</body></html>
