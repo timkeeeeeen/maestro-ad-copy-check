@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Maestro Ad Copy Check</title>
+<link rel="stylesheet" href="popup.css">
+<script src="counts.js" defer></script>
+<script src="popup.js" defer></script>
+</head>
+<body>
+<header><img src="icon32.png" width="26" height="26" alt=""><strong>Maestro</strong><button id="clear" type="button">Clear</button></header>
+<main>
+<h1>Ad copy check</h1>
+<p>LinkedIn single-image ads</p>
+<div><label for="intro">Introductory text</label><span id="introCount">0 / 150</span></div>
+<textarea id="intro" rows="4" placeholder="Paste your opening lines" autocomplete="off" spellcheck="false" aria-describedby="introCheck" autofocus></textarea>
+<output id="introCheck" for="intro">Aim for 150 characters. The limit is 3,000.</output>
+<div><label for="headline">Headline</label><span id="headlineCount">0 / 70</span></div>
+<textarea id="headline" rows="2" placeholder="Paste your headline" autocomplete="off" spellcheck="false" aria-describedby="headlineCheck"></textarea>
+<output id="headlineCheck" for="headline">Aim for 70 characters. The limit is 200.</output>
+<p class="note">Counts are estimates. Check the final preview in Campaign Manager.</p>
+</main>
+<footer><span>The checker runs locally and never saves your copy.</span>
+<a href="https://maestrogtm.com/linkedin-ad-mockup/" target="_blank" rel="noopener noreferrer">Open the full mockup tool ↗</a></footer>
+</body></html>
