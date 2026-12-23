@@ -88,7 +88,7 @@ function audit(path) {
 
 if (require.main === module) {
   try {
-    if (process.argv.length !== 3) throw new InputError('Usage: node cli.cjs drafts.csv');
+    if (process.argv.length !== 3) throw new InputError('Usage: maestro-ad-copy-check <drafts.csv | ->');
     process.exitCode = audit(process.argv[2]);
   } catch (error) {
     console.error(error instanceof InputError ? error.message : 'Unable to check the drafts.');

@@ -1,0 +1,40 @@
+{
+  "name": "@maestrogtm/ad-copy-check",
+  "version": "0.1.0",
+  "description": "Check LinkedIn single-image ad drafts in a CSV for length, truncation risk and emoji limits. Runs locally and omits draft text from the report.",
+  "license": "MIT",
+  "author": "Maestro",
+  "homepage": "https://maestrogtm.com/linkedin-ad-mockup/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/timkeeeeeen/maestro-ad-copy-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/timkeeeeeen/maestro-ad-copy-check/issues"
+  },
+  "keywords": [
+    "linkedin",
+    "ads",
+    "csv",
+    "cli",
+    "copywriting"
+  ],
+  "type": "commonjs",
+  "main": "./counts.js",
+  "bin": {
+    "maestro-ad-copy-check": "cli.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "cli.cjs",
+    "counts.js",
+    "examples.csv",
+    "cli.test.cjs",
+    "counts.test.cjs"
+  ],
+  "scripts": {
+    "test": "node --test cli.test.cjs counts.test.cjs"
+  }
+}
