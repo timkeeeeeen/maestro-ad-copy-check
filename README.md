@@ -34,6 +34,10 @@ The command exits with 0 if every field is within target, 1 if any draft needs a
 
 Open `popup.html` in a recent Chrome browser. To use it as a local extension, open `chrome://extensions`, enable developer mode, choose **Load unpacked** and select this project folder. Click the extension icon and paste a draft. Keep a copy elsewhere because closing the popup clears it.
 
+Version 0.1.1 resets the undo history when you press Clear. If you installed 0.1.0, close the popup before sharing your screen. [Download the updated preview](https://timkeeeeeen.github.io/maestro-ad-copy-check/chrome.html).
+
+To test Clear with Playwright and desktop Chrome installed, run `node clear.browser.cjs`. The test fills both fields, clears them and checks that Undo and Redo leave them blank over three rounds.
+
 The extension requests no permissions. It does not save drafts, read tabs or upload text. The optional [Maestro LinkedIn mockup](https://maestrogtm.com/linkedin-ad-mockup/) opens in a separate tab without your draft. Paste the copy there to check the layout alongside your image.
 
 ## How to read the counts

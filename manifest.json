@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Maestro Ad Copy Check",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Check LinkedIn single-image ad copy for length and emoji limits. See what may get cut off before you open Campaign Manager.",
   "homepage_url": "https://maestrogtm.com/linkedin-ad-mockup/",
   "action": {

@@ -19,11 +19,20 @@ function check(name) {
   }
   input.addEventListener('input',render);
   render();
-  return () => {input.value='';render();};
+  return () => {
+    // A value assignment alone leaves the previous draft in Chrome's undo history.
+    input.value = '';
+    render();
+    const blank = input.cloneNode(false);
+    blank.value = '';
+    input.replaceWith(blank);
+    return check(name);
+  };
 }
-const resetIntro = check('intro');
-const resetHeadline = check('headline');
+let resetIntro = check('intro');
+let resetHeadline = check('headline');
 document.getElementById('clear').addEventListener('click', () => {
-  resetIntro(); resetHeadline();
+  resetIntro = resetIntro();
+  resetHeadline = resetHeadline();
   document.getElementById('intro').focus();
 });
