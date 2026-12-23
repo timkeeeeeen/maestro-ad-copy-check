@@ -29,10 +29,24 @@ function check(name) {
     return check(name);
   };
 }
-let resetIntro = check('intro');
-let resetHeadline = check('headline');
-document.getElementById('clear').addEventListener('click', () => {
-  resetIntro = resetIntro();
-  resetHeadline = resetHeadline();
-  document.getElementById('intro').focus();
+// Opening the toolbar via a keyboard shortcut must not accept the notice.
+document.getElementById('decline').addEventListener('click', () => {
+  window.close();
+  // A standalone local preview opened in a tab might not allow window.close().
+  document.getElementById('consent').textContent = 'Cancelled. Close this tab or reload to start again.';
 });
+document.getElementById('agree').addEventListener('click', () => {
+  const editor = document.getElementById('editor');
+  document.getElementById('consent').hidden = true;
+  editor.hidden = false;
+  editor.inert = false;
+  for (const field of editor.querySelectorAll('textarea')) field.disabled = false;
+  document.getElementById('intro').focus();
+  let resetIntro = check('intro');
+  let resetHeadline = check('headline');
+  document.getElementById('clear').addEventListener('click', () => {
+    resetIntro = resetIntro();
+    resetHeadline = resetHeadline();
+    document.getElementById('intro').focus();
+  });
+}, {once:true});

@@ -1,3 +1,13 @@
+[hidden]{display:none!important}
+#consent{padding:19px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:650;color:#164b36;margin-bottom:18px}
+#consent h1{font-size:22px;line-height:1.2;letter-spacing:-.8px}
+#consent button{width:100%}
+#consent button:focus-visible{outline-offset:3px}
+#consent #agree:hover{background:#235846}
+#consent p{margin:14px 0}
+#consent button{font-size:14px;display:block;margin:10px 0 0;padding:10px 12px}
+#agree{color:white;background:#164b36}
 :root{font:14px/20px system-ui,sans-serif;color:#20292e;background:#fcfbf5}
 *{box-sizing:border-box}
 body{width:368px;margin:0}

@@ -8,6 +8,10 @@ const assert = require('node:assert/strict');
   try {
     const page = await browser.newPage();
     await page.goto(pathToFileURL(path.join(__dirname, 'popup.html')).href);
+    assert.equal(await page.locator('textarea:disabled').count(), 2);
+    assert.equal(await page.locator('#editor').isVisible(), false);
+    await page.getByRole('button', {name: 'I agree to check my copy locally'}).click();
+    assert.equal(await page.evaluate(() => document.activeElement.id), 'intro');
     const shortcut = process.platform === 'darwin' ? 'Meta' : 'Control';
     for (let round = 0; round < 3; round++) {
       for (const [name, limit] of [['intro', 150], ['headline', 70]]) {

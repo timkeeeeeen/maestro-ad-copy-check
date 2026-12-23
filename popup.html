@@ -8,18 +8,29 @@
 <script src="popup.js" defer></script>
 </head>
 <body>
+<section id="consent" aria-labelledby="consentTitle">
+<div class="brand"><img src="icon32.png" alt="" width="26" height="26">Maestro</div>
+<h1 id="consentTitle">Check your ad on this device</h1>
+<p id="purpose">Maestro uses the intro and headline you enter to count characters and emoji for LinkedIn single-image ads.</p>
+<p id="retention">Your draft and counts stay in this popup. The extension never saves or sends them. Clear or close the popup to discard them.</p>
+<p id="external">The optional mockup opens a separate website without your draft. You choose what to paste there.</p>
+<button type="button" id="agree" aria-describedby="purpose retention external">I agree to check my copy locally</button>
+<button type="button" id="decline">Cancel</button>
+</section>
+<div id="editor" hidden inert>
 <header><img src="icon32.png" width="26" height="26" alt=""><strong>Maestro</strong><button id="clear" type="button">Clear</button></header>
 <main>
 <h1>Ad copy check</h1>
 <p>LinkedIn single-image ads</p>
 <div><label for="intro">Introductory text</label><span id="introCount">0 / 150</span></div>
-<textarea id="intro" rows="4" placeholder="Paste your opening lines" autocomplete="off" spellcheck="false" aria-describedby="introCheck" autofocus></textarea>
+<textarea id="intro" rows="4" placeholder="Paste your opening lines" autocomplete="off" spellcheck="false" aria-describedby="introCheck" disabled></textarea>
 <output id="introCheck" for="intro">Aim for 150 characters. The limit is 3,000.</output>
 <div><label for="headline">Headline</label><span id="headlineCount">0 / 70</span></div>
-<textarea id="headline" rows="2" placeholder="Paste your headline" autocomplete="off" spellcheck="false" aria-describedby="headlineCheck"></textarea>
+<textarea id="headline" disabled rows="2" placeholder="Paste your headline" autocomplete="off" spellcheck="false" aria-describedby="headlineCheck"></textarea>
 <output id="headlineCheck" for="headline">Aim for 70 characters. The limit is 200.</output>
 <p class="note">Counts are estimates. Check the final preview in Campaign Manager.</p>
 </main>
 <footer><span>The checker runs locally and never saves your copy.</span>
 <a href="https://maestrogtm.com/linkedin-ad-mockup/" target="_blank" rel="noopener noreferrer">Open the full mockup tool ↗</a></footer>
+</div>
 </body></html>

@@ -4,23 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Check a LinkedIn single-image ad before you upload it. See which words may get cut off and check emoji and character counts in Chrome.">
-<title>Maestro Ad Copy Check for Chrome | Preview and privacy</title>
+<title>Maestro Ad Copy Check for Chrome | Support and privacy</title>
 <link rel="stylesheet" href="style.css">
 <style>
-body{max-width:1056px}main{padding-top:52px}.layout{grid-template-columns:1.13fr 1fr;gap:54px;align-items:center}.kicker{font-size:12px;letter-spacing:.09em;color:#245c44;font-weight:700;margin-bottom:18px}.display{background:radial-gradient(#cbd3cd .7px,transparent .9px)0 0/12px 12px,#eef1ed;display:grid;place-items:center;padding:32px;border-radius:18px}img{max-width:100%;height:auto;display:block;border-radius:11px;box-shadow:0 8px 22px #10281e1f}h1{font-size:clamp(36px,4.5vw,56px)}.lead{font-size:19px;color:#41594c;line-height:1.5;margin:18px 0 28px}.button{background:#184c39;color:#fff;font-weight:600;text-decoration:none;border-radius:9px;display:inline-block;padding:13px 21px}small{font-size:14px;margin:11px 0 28px}li{padding:4px 0}ol{padding-left:22px}.notes{gap:50px;margin-top:40px}.notes h2{font-size:22px}.notes p{margin:10px 0}.example{font-size:15px;line-height:1.55;padding:18px 20px;background:#e5efd8;border-radius:10px}.example p+p{margin-top:10px}code{overflow-wrap:anywhere}
+body{max-width:1056px}main{padding-top:52px}.layout{grid-template-columns:1.13fr 1fr;gap:54px;align-items:start}.kicker{font-size:12px;letter-spacing:.09em;color:#245c44;font-weight:700;margin-bottom:18px}.display{background:radial-gradient(#cbd3cd .7px,transparent .9px)0 0/12px 12px,#eef1ed;display:grid;place-items:center;padding:32px;border-radius:18px}img{max-width:100%;height:auto;display:block;border-radius:11px;box-shadow:0 8px 22px #10281e1f}h1{font-size:clamp(36px,4.5vw,56px)}.lead{font-size:19px;color:#41594c;line-height:1.5;margin:18px 0 28px}.button{background:#184c39;color:#fff;font-weight:600;text-decoration:none;border-radius:9px;display:inline-block;padding:13px 21px}small{font-size:14px;margin:11px 0 28px}li{padding:4px 0}ol{padding-left:22px}.notes{gap:50px;margin-top:40px}.notes h2{font-size:22px}.notes p{margin:10px 0}.example{font-size:15px;line-height:1.55;padding:18px 20px;background:#e5efd8;border-radius:10px}.example p+p{margin-top:10px}code{overflow-wrap:anywhere}
 @media(max-width:820px){main{padding-top:30px}.layout,.notes{grid-template-columns:1fr;gap:22px}.display{padding:20px 14px}.notes{margin-top:24px}header{flex-wrap:wrap}}
+.gate{padding:20px 0;border-top:1px solid #baccc2}.gate p{margin:10px 0}.gate label{display:flex;align-items:start;gap:10px;margin:16px 0;cursor:pointer}.gate input{width:19px;height:19px;flex-shrink:0;margin:2px 0;accent-color:#164b36}.gate button{border:0;font:inherit;font-weight:650;cursor:pointer;background:#164b36;color:white}.gate button:disabled{cursor:default;background:#e2e9e4;color:#44564a;opacity:1}.gate button:enabled:hover{background:#255e46}.gate :focus-visible{outline:3px solid #27724c;outline-offset:3px}.gate small{display:block;margin-bottom:0}
 </style>
 </head>
 <body>
-<header><a href="https://maestrogtm.com/" class="brand"><svg aria-hidden="true" viewBox="0 0 32 32" width="29" height="29"><path fill="#194c3b" d="M0 26V6h5l11 13L27 6h5v20h-6V16L16 28 6 16v10Z"/></svg>Maestro</a><a href="./">LinkedIn ad templates ↗</a></header>
+<header><a href="https://maestrogtm.com/" class="brand"><svg aria-hidden="true" viewBox="0 0 32 32" width="29" height="29"><path fill="#194c3b" d="M0 26V6h5l11 13L27 6h5v20h-6V16L16 28 6 16v10Z"/></svg>Maestro</a><a href="https://timkeeeeeen.github.io/maestro-ad-copy-check/">LinkedIn ad templates ↗</a></header>
 <main>
 <div class="layout">
 <section>
-<p class="kicker">CHROME PREVIEW · 0.1.1</p>
+<p class="kicker">CHROME PREVIEW · 0.1.2</p>
 <h1>Will your LinkedIn headline fit?</h1>
 <p class="lead">Paste the intro and headline for a single-image ad. Maestro Ad Copy Check counts characters and emoji and shows how much to trim.</p>
-<a class="button" href="https://github.com/timkeeeeeen/maestro-ad-copy-check/releases/download/chrome-preview-v0.1.1/maestro-ad-copy-check-chrome-0.1.1.zip">Download preview ZIP ↓</a>
-<small>Desktop Chrome · Manual installation · <a href="#privacy">Privacy</a></small>
+<section class="gate" aria-labelledby="notice">
+<h2 id="notice">Before you install</h2>
+<p id="notice-text">The extension checks only the intro and headline you enter. It counts characters and emoji on your device. The draft and counts stay in the popup until you clear or close it. The extension never saves or sends them.</p>
+<p>The optional mockup opens a separate website without your draft. <a href="#privacy">Read the privacy policy</a>.</p>
+<p>Preview for desktop Chrome. Install it manually or open the extracted popup in a browser tab.</p>
+<div id="offer" hidden>
+<label for="accept"><input id="accept" type="checkbox" autocomplete="off" aria-describedby="notice-text"> I agree to this local use of my draft.</label>
+<button class="button" id="download" type="button" disabled data-url="https://github.com/timkeeeeeen/maestro-ad-copy-check/releases/download/chrome-preview-v0.1.2/maestro-ad-copy-check-chrome-0.1.2.zip">Download preview ZIP ↓</button>
+<small>Version 0.1.2 · Hosted on GitHub</small></div>
+<noscript>Enable JavaScript to use the preview download.</noscript>
+</section>
 <div class="example">
 <p><strong>73 characters</strong><br>See which campaigns booked meetings with the accounts on your target list</p>
 <p><strong>58 characters</strong><br>Which campaigns booked meetings with your target accounts?</p>
@@ -30,10 +40,11 @@ body{max-width:1056px}main{padding-top:52px}.layout{grid-template-columns:1.13fr
 </div>
 <div class="notes">
 <section><h2>Install the preview</h2>
-<ol><li>Download the ZIP and extract it to a folder you can keep.</li>
-<li>Open <code>chrome://extensions</code> and enable Developer mode.</li>
-<li>Choose <strong>Load unpacked</strong>, select the extracted folder and open Maestro Ad Copy Check in the extensions menu.</li></ol>
-<p>This preview runs locally. If your browser requires a store installation, wait for a store release. You can also open <code>popup.html</code> in the extracted folder to check a draft.</p></section>
+<ol><li>Download and extract the ZIP. To try the checker without installing it, open <code>popup.html</code> from the extracted folder.</li>
+<li>For the toolbar version, open <code>chrome://extensions</code>. If your browser requires a store installation, wait for a store release.</li>
+<li>Remove any earlier preview. Enable Developer mode, choose <strong>Load unpacked</strong>, and select the extracted folder.</li>
+<li>Open Maestro Ad Copy Check from the Extensions menu. Review the notice, then choose whether to check your draft. Cancel closes the popup.</li></ol>
+<p>Keep your own copy. When you close the popup, the draft and your choice disappear.</p></section>
 <section><h2>Read the warning</h2>
 <p>LinkedIn recommends 150 characters for the intro and 70 for the headline. A 73-character headline can fit the field and still get cut off in the feed.</p>
 <p>The checker flags more than 3,000 characters or 10 emoji in the intro, or more than 200 characters in the headline. Counts are estimates.</p>
@@ -46,12 +57,12 @@ body{max-width:1056px}main{padding-top:52px}.layout{grid-template-columns:1.13fr
 <p>The extension uses the text you enter only to count characters and emoji and flag copy that may get cut off. It runs on your device. It requests no browser permissions and does not read your tabs, track your activity, save your draft or send it to a server. Clear resets both fields. Closing the popup discards the draft.</p>
 <p>The mockup link opens a separate website. The extension leaves your text behind. You choose what to paste there.</p>
 <p>Maestro Ad Copy Check uses your draft and the counts it generates only for the checks described here. This use complies with the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store Limited Use requirements</a>.</p>
-<p>In version 0.1.0, Undo could bring back text after you pressed Clear. Close that popup to discard your draft. Version 0.1.1 resets both fields and their undo history when you press Clear.</p>
-<p>Version 0.1.1 · December 23, 2026</p></section>
+<p>In version 0.1.0, Undo could bring back text after you pressed Clear. Close that popup to discard your draft. Versions 0.1.1 and 0.1.2 reset both fields and their undo history when you press Clear.</p>
+<p>Version 0.1.2 asks for agreement before it lets you enter text. Cancel closes the popup. The extension does not sell, share, or transfer your draft or counts.</p>
+<p>Version 0.1.2 · December 23, 2026</p></section>
 <section><h2>Need help?</h2>
-<p>If Chrome says the manifest is missing, select the folder containing <code>manifest.json</code>. Keep the folder in place while you use the extension.</p>
-<p>To remove the preview, select Remove on its card in <code>chrome://extensions</code>, then delete the folder.</p>
+<p>To remove the extension, open <code>chrome://extensions</code> and choose Remove on its card.</p>
 <p><a href="https://github.com/timkeeeeeen/maestro-ad-copy-check/discussions">Ask a question or report a problem</a> using a fictional example. Leave client information out of public posts.</p></section>
 </div></main>
 <footer><a href="https://github.com/timkeeeeeen/maestro-ad-copy-check">View source ↗</a><a href="https://www.linkedin.com/help/lms/answer/a426534/">LinkedIn specifications ↗</a></footer>
-</body></html>
+<script src="chrome-consent.js"></script></body></html>

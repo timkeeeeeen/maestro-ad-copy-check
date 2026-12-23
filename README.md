@@ -45,9 +45,9 @@ The command exits with 0 if every field is within target, 1 if any draft needs a
 
 ## Check one draft
 
-In the full source, open `popup.html` in a recent Chrome browser. To use it as a local extension, open `chrome://extensions`, enable developer mode, choose **Load unpacked** and select this project folder. Click the extension icon and paste a draft. Keep a copy elsewhere because closing the popup clears it.
+[Get the Chrome preview and read the privacy notice](https://timkeeeeeen.github.io/maestro-ad-copy-check/chrome.html). The extension checks your draft on this device. It never saves or sends the text. On each open, you can agree to the local check or cancel before typing. Keep a separate copy of your draft.
 
-Version 0.1.1 resets the undo history when you press Clear. If you installed 0.1.0, close the popup before sharing your screen. [Download the updated preview](https://timkeeeeeen.github.io/maestro-ad-copy-check/chrome.html).
+To try the preview without installing it, open `popup.html` from the extracted ZIP in a recent version of Chrome. For the toolbar version, follow the installation steps on the preview page. Version 0.1.2 adds the consent prompt and retains the Clear fix from 0.1.1. If you still use 0.1.0, close its popup before sharing your screen.
 
 To test Clear with Playwright and desktop Chrome installed, run `node clear.browser.cjs`. The test fills both fields, clears them and checks that Undo and Redo leave them blank over three rounds.
 
